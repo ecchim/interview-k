@@ -1,0 +1,50 @@
+[
+  {
+    "ContainingType": "Library.API.EndPoints.LibraryEndpoints",
+    "Method": "GetAverageLoanDuration",
+    "RelativePath": "api/GetAverageLoanDuration",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Library.API.EndPoints.LibraryEndpoints",
+    "Method": "GetOverdueLoans",
+    "RelativePath": "api/GetOverdueLoans",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Library.API.EndPoints.LibraryEndpoints",
+    "Method": "GetTopBooksPerGenre",
+    "RelativePath": "api/GetTopBooksPerGenre",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

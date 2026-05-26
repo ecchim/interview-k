@@ -1,0 +1,51 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Library.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/GetOverdueLoans": {
+      "get": {
+        "tags": [
+          "LibraryEndpoints"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GetTopBooksPerGenre": {
+      "get": {
+        "tags": [
+          "LibraryEndpoints"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GetAverageLoanDuration": {
+      "get": {
+        "tags": [
+          "LibraryEndpoints"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "LibraryEndpoints"
+    }
+  ]
+}

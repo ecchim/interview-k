@@ -1,0 +1,9 @@
+<app-overdue-loans-filter
+  (genreFilterChange)="onGenreChange($event)"
+  (borrowerFilterChange)="onBorrowerChange($event)">
+</app-overdue-loans-filter>
+
+<app-overdue-loans-list
+  [genreFilter]="genreFilter"
+  [borrowerFilter]="borrowerFilter">
+</app-overdue-loans-list>

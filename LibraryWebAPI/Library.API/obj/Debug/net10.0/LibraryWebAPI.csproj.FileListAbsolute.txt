@@ -1,0 +1,6 @@
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\LibraryWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\LibraryWebAPI.AssemblyInfoInputs.cache
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\LibraryWebAPI.AssemblyInfo.cs
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\LibraryWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\kotec\source\repos\LibraryWebAPI\LibraryWebAPI\obj\Debug\net10.0\LibraryWebAPI.MvcApplicationPartsAssemblyInfo.cache

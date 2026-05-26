@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Library.API/Library.API.csproj" />
+  <Project Path="Library.Application/Library.Application.csproj" />
+  <Project Path="Library.Domain/Library.Domain.csproj" />
+  <Project Path="Library.Infrastructure/Library.Infrastructure.csproj" />
+  <Project Path="Library.Tests/Library.Tests.csproj" Id="3270822f-5916-4b88-8b40-741d15ba2440" />
+</Solution>

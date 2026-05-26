@@ -1,0 +1,49 @@
+@if (loading()) {
+    <p>Loading</p>
+} @else if (error()) {
+    <p>{{ errorMessage() }}</p>
+} @else {
+    <table>
+        <thead>
+            <tr>
+                <th>Book: Title</th>
+                <th>Book: Author</th>
+                <th>Book: Genre</th>
+                <th>Book: Published Year</th>
+                <th>Book: Id</th>
+                <th>Loan: Borrower Name</th>
+                <th>Loan: Borrower Employee Id</th>
+                <th>Loan: Loan Date</th>
+                <th>Loan: Due Date</th>
+                <th>Loan: Return Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (bookLoanDto of filteredOverDueLoans(); track bookLoanDto.loan.id) {
+                <tr>
+                    <td>{{ bookLoanDto.book.title }}</td>
+                    <td>{{ bookLoanDto.book.author }}</td>
+                    <td>{{ bookLoanDto.book.genre }}</td>
+                    <td>{{ bookLoanDto.book.publishedYear }}</td>
+                    <td>{{ bookLoanDto.book.id }}</td>
+                    <td>{{ bookLoanDto.loan.borrower.name }}</td>
+                    <td>{{ bookLoanDto.loan.borrower.employeeId }}</td>
+                    <td>{{ bookLoanDto.loan.loanDate }}</td>
+                    <td>{{ bookLoanDto.loan.dueDate }}</td>
+                    <td>{{ bookLoanDto.loan.returnDate }}</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <br>
+    <h2>ParseErrors</h2>
+    @if (parseErrors().length === 0) {
+        <p>No errors</p>
+    } @else {
+        <ul>
+            @for (error of parseErrors(); track error.id) {
+                <li>Type: {{ error.nodeType }}, ID: {{ error.id }}, Message: {{ error.message }}</li>
+            }
+        </ul>
+    }
+}
